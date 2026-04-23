@@ -1,0 +1,1 @@
+# wezterm-go-bind
