@@ -1,4 +1,4 @@
-# wezterm-go-bind
+# go-wezterm
 
 A Go binding for [WezTerm](https://wezfurlong.org/wezterm/).
 
